@@ -1,4 +1,10 @@
+import { useState } from "react";
+import { postData } from "../raw-data/post-data";
+
 function Posts() {
+  const [addLike, setAddLike] = useState({});
+  const [addDislike, setAddDislike] = useState({});
+
   return (
     <div class="app-wrapper">
       <h1 class="app-title">Posts</h1>
